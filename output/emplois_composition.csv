@@ -1,0 +1,872 @@
+Emploi,Secteur,Tache,Poids (%),AI Score Tache (%),Contribution (pp)
+Commis à la saisie de données,Technologie & Informatique,Saisie de données et transcription,70,94,65.8
+Commis à la saisie de données,Technologie & Informatique,Traitement et transformation de données,15,88,13.2
+Commis à la saisie de données,Technologie & Informatique,"Classement, documentation et tenue de dossiers",10,92,9.2
+Commis à la saisie de données,Technologie & Informatique,Inspection qualité et tests,5,72,3.6
+Commis à la paie,Ressources Humaines,Comptabilité courante et tenue de livres,30,90,27.0
+Commis à la paie,Ressources Humaines,Traitement et transformation de données,25,88,22.0
+Commis à la paie,Ressources Humaines,Saisie de données et transcription,15,94,14.1
+Commis à la paie,Ressources Humaines,"Classement, documentation et tenue de dossiers",10,92,9.2
+Commis à la paie,Ressources Humaines,Évaluation de conformité réglementaire,12,72,8.6
+Commis à la paie,Ressources Humaines,Décisions routinières basées sur des règles,8,82,6.6
+Codeur médical,Santé & Médical,Traitement et transformation de données,30,88,26.4
+Codeur médical,Santé & Médical,Saisie de données et transcription,20,94,18.8
+Codeur médical,Santé & Médical,Évaluation de conformité réglementaire,20,72,14.4
+Codeur médical,Santé & Médical,"Classement, documentation et tenue de dossiers",15,92,13.8
+Codeur médical,Santé & Médical,Recherche d'information et veille,10,85,8.5
+Codeur médical,Santé & Médical,Inspection qualité et tests,5,72,3.6
+Secrétaire juridique,Juridique,"Classement, documentation et tenue de dossiers",25,92,23.0
+Secrétaire juridique,Juridique,Planification et gestion d'agenda,20,90,18.0
+Secrétaire juridique,Juridique,Saisie de données et transcription,15,94,14.1
+Secrétaire juridique,Juridique,Rédaction de rapports et documents,12,80,9.6
+Secrétaire juridique,Juridique,Traitement et transformation de données,10,88,8.8
+Secrétaire juridique,Juridique,Recherche d'information et veille,8,85,6.8
+Secrétaire juridique,Juridique,Communication verbale et présentations,10,25,2.5
+Préparateur d'impôts,Finance & Banque,Comptabilité courante et tenue de livres,25,90,22.5
+Préparateur d'impôts,Finance & Banque,Évaluation de conformité réglementaire,25,72,18.0
+Préparateur d'impôts,Finance & Banque,Traitement et transformation de données,15,88,13.2
+Préparateur d'impôts,Finance & Banque,Analyse mathématique et quantitative,12,82,9.8
+Préparateur d'impôts,Finance & Banque,Saisie de données et transcription,10,94,9.4
+Préparateur d'impôts,Finance & Banque,Recherche d'information et veille,8,85,6.8
+Préparateur d'impôts,Finance & Banque,Gestion de la relation client/parties prenantes,5,20,1.0
+Transcripteur médical,Santé & Médical,Saisie de données et transcription,60,94,56.4
+Transcripteur médical,Santé & Médical,"Classement, documentation et tenue de dossiers",10,92,9.2
+Transcripteur médical,Santé & Médical,Recherche d'information et veille,8,85,6.8
+Transcripteur médical,Santé & Médical,Inspection qualité et tests,7,72,5.0
+Transcripteur médical,Santé & Médical,Écoute active et compréhension contextuelle,15,22,3.3
+Parajuriste / Assistant juridique,Juridique,Recherche d'information et veille,20,85,17.0
+Parajuriste / Assistant juridique,Juridique,Analyse juridique et recherche de jurisprudence,25,62,15.5
+Parajuriste / Assistant juridique,Juridique,"Classement, documentation et tenue de dossiers",15,92,13.8
+Parajuriste / Assistant juridique,Juridique,Rédaction de rapports et documents,15,80,12.0
+Parajuriste / Assistant juridique,Juridique,Traitement et transformation de données,10,88,8.8
+Parajuriste / Assistant juridique,Juridique,Saisie de données et transcription,5,94,4.7
+Parajuriste / Assistant juridique,Juridique,Planification et gestion d'agenda,5,90,4.5
+Parajuriste / Assistant juridique,Juridique,Évaluation de conformité réglementaire,5,72,3.6
+Comptable,Finance & Banque,Comptabilité courante et tenue de livres,25,90,22.5
+Comptable,Finance & Banque,Traitement et transformation de données,15,88,13.2
+Comptable,Finance & Banque,Évaluation de conformité réglementaire,15,72,10.8
+Comptable,Finance & Banque,Rédaction de rapports et documents,10,80,8.0
+Comptable,Finance & Banque,Analyse de données et reconnaissance de patterns,10,78,7.8
+Comptable,Finance & Banque,Analyse mathématique et quantitative,8,82,6.6
+Comptable,Finance & Banque,"Classement, documentation et tenue de dossiers",7,92,6.4
+Comptable,Finance & Banque,Évaluation et gestion des risques,5,68,3.4
+Comptable,Finance & Banque,Gestion de la relation client/parties prenantes,5,20,1.0
+Caissier de banque,Finance & Banque,Traitement et transformation de données,25,88,22.0
+Caissier de banque,Finance & Banque,Saisie de données et transcription,20,94,18.8
+Caissier de banque,Finance & Banque,Décisions routinières basées sur des règles,20,82,16.4
+Caissier de banque,Finance & Banque,"Classement, documentation et tenue de dossiers",10,92,9.2
+Caissier de banque,Finance & Banque,Évaluation de conformité réglementaire,10,72,7.2
+Caissier de banque,Finance & Banque,Communication verbale et présentations,15,25,3.8
+Examinateur fiscal,Gouvernement & Administration publique,Évaluation de conformité réglementaire,25,72,18.0
+Examinateur fiscal,Gouvernement & Administration publique,Analyse de données et reconnaissance de patterns,20,78,15.6
+Examinateur fiscal,Gouvernement & Administration publique,Décisions routinières basées sur des règles,15,82,12.3
+Examinateur fiscal,Gouvernement & Administration publique,Traitement et transformation de données,12,88,10.6
+Examinateur fiscal,Gouvernement & Administration publique,Recherche d'information et veille,8,85,6.8
+Examinateur fiscal,Gouvernement & Administration publique,"Classement, documentation et tenue de dossiers",7,92,6.4
+Examinateur fiscal,Gouvernement & Administration publique,Rédaction de rapports et documents,8,80,6.4
+Examinateur fiscal,Gouvernement & Administration publique,Communication verbale et présentations,5,25,1.2
+Souscripteur d'assurance,Finance & Banque,Évaluation et gestion des risques,30,68,20.4
+Souscripteur d'assurance,Finance & Banque,Analyse de données et reconnaissance de patterns,20,78,15.6
+Souscripteur d'assurance,Finance & Banque,Décisions routinières basées sur des règles,15,82,12.3
+Souscripteur d'assurance,Finance & Banque,Évaluation de conformité réglementaire,10,72,7.2
+Souscripteur d'assurance,Finance & Banque,Rédaction de rapports et documents,8,80,6.4
+Souscripteur d'assurance,Finance & Banque,Traitement et transformation de données,7,88,6.2
+Souscripteur d'assurance,Finance & Banque,Recherche d'information et veille,5,85,4.2
+Souscripteur d'assurance,Finance & Banque,Analyse mathématique et quantitative,5,82,4.1
+Manutentionnaire / Magasinier,Commerce & Vente au détail,Tâches physiques prévisibles et répétitives,45,78,35.1
+Manutentionnaire / Magasinier,Commerce & Vente au détail,Saisie de données et transcription,10,94,9.4
+Manutentionnaire / Magasinier,Commerce & Vente au détail,Surveillance de processus et supervision,12,72,8.6
+Manutentionnaire / Magasinier,Commerce & Vente au détail,"Classement, documentation et tenue de dossiers",8,92,7.4
+Manutentionnaire / Magasinier,Commerce & Vente au détail,Inspection qualité et tests,8,72,5.8
+Manutentionnaire / Magasinier,Commerce & Vente au détail,Conduite de véhicules et opération d'équipement lourd,10,55,5.5
+Manutentionnaire / Magasinier,Commerce & Vente au détail,Surveillance sécurité et conformité HSE,7,52,3.6
+Technicien de laboratoire,Science & Recherche,Tâches physiques prévisibles et répétitives,20,78,15.6
+Technicien de laboratoire,Science & Recherche,Saisie de données et transcription,15,94,14.1
+Technicien de laboratoire,Science & Recherche,Inspection qualité et tests,15,72,10.8
+Technicien de laboratoire,Science & Recherche,"Classement, documentation et tenue de dossiers",10,92,9.2
+Technicien de laboratoire,Science & Recherche,Traitement et transformation de données,10,88,8.8
+Technicien de laboratoire,Science & Recherche,Surveillance de processus et supervision,12,72,8.6
+Technicien de laboratoire,Science & Recherche,Surveillance sécurité et conformité HSE,8,52,4.2
+Technicien de laboratoire,Science & Recherche,Motricité fine et travail de précision,5,35,1.8
+Technicien de laboratoire,Science & Recherche,Maintenance et réparation d'équipement,5,30,1.5
+Analyste logistique,Transport & Logistique,Analyse de données et reconnaissance de patterns,25,78,19.5
+Analyste logistique,Transport & Logistique,Traitement et transformation de données,15,88,13.2
+Analyste logistique,Transport & Logistique,Modélisation statistique et prédictive,12,75,9.0
+Analyste logistique,Transport & Logistique,Planification et gestion d'agenda,10,90,9.0
+Analyste logistique,Transport & Logistique,Rédaction de rapports et documents,10,80,8.0
+Analyste logistique,Transport & Logistique,Coordination de projet et suivi,10,58,5.8
+Analyste logistique,Transport & Logistique,Approvisionnement et achats,5,72,3.6
+Analyste logistique,Transport & Logistique,Évaluation et gestion des risques,5,68,3.4
+Analyste logistique,Transport & Logistique,Communication verbale et présentations,8,25,2.0
+Inspecteur qualité,Manufacturier & Industriel,Inspection qualité et tests,40,72,28.8
+Inspecteur qualité,Manufacturier & Industriel,Surveillance de processus et supervision,15,72,10.8
+Inspecteur qualité,Manufacturier & Industriel,Évaluation de conformité réglementaire,12,72,8.6
+Inspecteur qualité,Manufacturier & Industriel,Rédaction de rapports et documents,10,80,8.0
+Inspecteur qualité,Manufacturier & Industriel,"Classement, documentation et tenue de dossiers",8,92,7.4
+Inspecteur qualité,Manufacturier & Industriel,Analyse de données et reconnaissance de patterns,8,78,6.2
+Inspecteur qualité,Manufacturier & Industriel,Surveillance sécurité et conformité HSE,7,52,3.6
+Rédacteur technique,Technologie & Informatique,Rédaction de rapports et documents,40,80,32.0
+Rédacteur technique,Technologie & Informatique,Recherche d'information et veille,20,85,17.0
+Rédacteur technique,Technologie & Informatique,Création de contenu et copywriting,15,72,10.8
+Rédacteur technique,Technologie & Informatique,Design visuel et mise en page,8,58,4.6
+Rédacteur technique,Technologie & Informatique,"Classement, documentation et tenue de dossiers",5,92,4.6
+Rédacteur technique,Technologie & Informatique,Écoute active et compréhension contextuelle,7,22,1.5
+Rédacteur technique,Technologie & Informatique,Communication verbale et présentations,5,25,1.2
+Traducteur / Interprète,Créatif & Médias,Traduction et interprétation,50,76,38.0
+Traducteur / Interprète,Créatif & Médias,Rédaction de rapports et documents,15,80,12.0
+Traducteur / Interprète,Créatif & Médias,Recherche d'information et veille,10,85,8.5
+Traducteur / Interprète,Créatif & Médias,Création de contenu et copywriting,8,72,5.8
+Traducteur / Interprète,Créatif & Médias,Inspection qualité et tests,7,72,5.0
+Traducteur / Interprète,Créatif & Médias,Écoute active et compréhension contextuelle,10,22,2.2
+Évaluateur immobilier,Immobilier,Analyse de données et reconnaissance de patterns,25,78,19.5
+Évaluateur immobilier,Immobilier,Analyse mathématique et quantitative,15,82,12.3
+Évaluateur immobilier,Immobilier,Rédaction de rapports et documents,15,80,12.0
+Évaluateur immobilier,Immobilier,Évaluation de conformité réglementaire,10,72,7.2
+Évaluateur immobilier,Immobilier,Recherche d'information et veille,8,85,6.8
+Évaluateur immobilier,Immobilier,Inspection qualité et tests,8,72,5.8
+Évaluateur immobilier,Immobilier,"Classement, documentation et tenue de dossiers",5,92,4.6
+Évaluateur immobilier,Immobilier,Tâches physiques en environnement variable,10,22,2.2
+Évaluateur immobilier,Immobilier,Jugement complexe et planification stratégique,4,25,1.0
+Analyste financier,Finance & Banque,Analyse de données et reconnaissance de patterns,25,78,19.5
+Analyste financier,Finance & Banque,Rédaction de rapports et documents,15,80,12.0
+Analyste financier,Finance & Banque,Modélisation statistique et prédictive,15,75,11.2
+Analyste financier,Finance & Banque,Recherche d'information et veille,12,85,10.2
+Analyste financier,Finance & Banque,Analyse mathématique et quantitative,10,82,8.2
+Analyste financier,Finance & Banque,Traitement et transformation de données,7,88,6.2
+Analyste financier,Finance & Banque,Communication verbale et présentations,8,25,2.0
+Analyste financier,Finance & Banque,Jugement complexe et planification stratégique,8,25,2.0
+Scientifique des données,Technologie & Informatique,Analyse de données et reconnaissance de patterns,25,78,19.5
+Scientifique des données,Technologie & Informatique,Modélisation statistique et prédictive,25,75,18.8
+Scientifique des données,Technologie & Informatique,Développement logiciel et programmation,15,65,9.8
+Scientifique des données,Technologie & Informatique,Traitement et transformation de données,10,88,8.8
+Scientifique des données,Technologie & Informatique,Rédaction de rapports et documents,8,80,6.4
+Scientifique des données,Technologie & Informatique,Recherche d'information et veille,5,85,4.2
+Scientifique des données,Technologie & Informatique,Résolution créative de problèmes,7,35,2.5
+Scientifique des données,Technologie & Informatique,Communication verbale et présentations,5,25,1.2
+Ouvrier d'assemblage,Manufacturier & Industriel,Tâches physiques prévisibles et répétitives,60,78,46.8
+Ouvrier d'assemblage,Manufacturier & Industriel,Inspection qualité et tests,15,72,10.8
+Ouvrier d'assemblage,Manufacturier & Industriel,Surveillance de processus et supervision,10,72,7.2
+Ouvrier d'assemblage,Manufacturier & Industriel,Surveillance sécurité et conformité HSE,7,52,3.6
+Ouvrier d'assemblage,Manufacturier & Industriel,Maintenance et réparation d'équipement,8,30,2.4
+Spécialiste SEO/SEM,Marketing & Communication,Analyse de données et reconnaissance de patterns,25,78,19.5
+Spécialiste SEO/SEM,Marketing & Communication,Création de contenu et copywriting,15,72,10.8
+Spécialiste SEO/SEM,Marketing & Communication,Recherche d'information et veille,10,85,8.5
+Spécialiste SEO/SEM,Marketing & Communication,Rédaction de rapports et documents,10,80,8.0
+Spécialiste SEO/SEM,Marketing & Communication,Développement logiciel et programmation,12,65,7.8
+Spécialiste SEO/SEM,Marketing & Communication,Traitement et transformation de données,7,88,6.2
+Spécialiste SEO/SEM,Marketing & Communication,Modélisation statistique et prédictive,8,75,6.0
+Spécialiste SEO/SEM,Marketing & Communication,Résolution créative de problèmes,8,35,2.8
+Spécialiste SEO/SEM,Marketing & Communication,Communication verbale et présentations,5,25,1.2
+Actuaire,Finance & Banque,Modélisation statistique et prédictive,30,75,22.5
+Actuaire,Finance & Banque,Analyse mathématique et quantitative,20,82,16.4
+Actuaire,Finance & Banque,Évaluation et gestion des risques,15,68,10.2
+Actuaire,Finance & Banque,Analyse de données et reconnaissance de patterns,12,78,9.4
+Actuaire,Finance & Banque,Rédaction de rapports et documents,8,80,6.4
+Actuaire,Finance & Banque,Développement logiciel et programmation,5,65,3.2
+Actuaire,Finance & Banque,Jugement complexe et planification stratégique,5,25,1.2
+Actuaire,Finance & Banque,Communication verbale et présentations,5,25,1.2
+Ingénieur QA / Testeur,Technologie & Informatique,Inspection qualité et tests,25,72,18.0
+Ingénieur QA / Testeur,Technologie & Informatique,Développement logiciel et programmation,25,65,16.2
+Ingénieur QA / Testeur,Technologie & Informatique,Analyse de données et reconnaissance de patterns,15,78,11.7
+Ingénieur QA / Testeur,Technologie & Informatique,Rédaction de rapports et documents,10,80,8.0
+Ingénieur QA / Testeur,Technologie & Informatique,Surveillance de processus et supervision,10,72,7.2
+Ingénieur QA / Testeur,Technologie & Informatique,"Classement, documentation et tenue de dossiers",7,92,6.4
+Ingénieur QA / Testeur,Technologie & Informatique,Résolution créative de problèmes,8,35,2.8
+Bibliothécaire,Éducation,Recherche d'information et veille,30,85,25.5
+Bibliothécaire,Éducation,"Classement, documentation et tenue de dossiers",20,92,18.4
+Bibliothécaire,Éducation,Traitement et transformation de données,8,88,7.0
+Bibliothécaire,Éducation,Planification et gestion d'agenda,7,90,6.3
+Bibliothécaire,Éducation,Création de contenu et copywriting,7,72,5.0
+Bibliothécaire,Éducation,Enseignement et formation,10,25,2.5
+Bibliothécaire,Éducation,Communication verbale et présentations,10,25,2.5
+Bibliothécaire,Éducation,Écoute active et compréhension contextuelle,8,22,1.8
+Répartiteur / Dispatcher,Transport & Logistique,Planification et gestion d'agenda,25,90,22.5
+Répartiteur / Dispatcher,Transport & Logistique,Décisions routinières basées sur des règles,20,82,16.4
+Répartiteur / Dispatcher,Transport & Logistique,Traitement et transformation de données,12,88,10.6
+Répartiteur / Dispatcher,Transport & Logistique,Surveillance de processus et supervision,10,72,7.2
+Répartiteur / Dispatcher,Transport & Logistique,"Classement, documentation et tenue de dossiers",5,92,4.6
+Répartiteur / Dispatcher,Transport & Logistique,Communication verbale et présentations,15,25,3.8
+Répartiteur / Dispatcher,Transport & Logistique,Écoute active et compréhension contextuelle,8,22,1.8
+Répartiteur / Dispatcher,Transport & Logistique,Intervention d'urgence et premiers secours,5,8,0.4
+Analyste d'études de marché,Marketing & Communication,Analyse de données et reconnaissance de patterns,25,78,19.5
+Analyste d'études de marché,Marketing & Communication,Recherche d'information et veille,15,85,12.8
+Analyste d'études de marché,Marketing & Communication,Rédaction de rapports et documents,12,80,9.6
+Analyste d'études de marché,Marketing & Communication,Modélisation statistique et prédictive,12,75,9.0
+Analyste d'études de marché,Marketing & Communication,Traitement et transformation de données,10,88,8.8
+Analyste d'études de marché,Marketing & Communication,Résolution créative de problèmes,8,35,2.8
+Analyste d'études de marché,Marketing & Communication,Communication verbale et présentations,8,25,2.0
+Analyste d'études de marché,Marketing & Communication,Jugement complexe et planification stratégique,5,25,1.2
+Analyste d'études de marché,Marketing & Communication,Écoute active et compréhension contextuelle,5,22,1.1
+Caissier,Commerce & Vente au détail,Traitement et transformation de données,25,88,22.0
+Caissier,Commerce & Vente au détail,Décisions routinières basées sur des règles,20,82,16.4
+Caissier,Commerce & Vente au détail,Tâches physiques prévisibles et répétitives,15,78,11.7
+Caissier,Commerce & Vente au détail,Saisie de données et transcription,10,94,9.4
+Caissier,Commerce & Vente au détail,Communication verbale et présentations,20,25,5.0
+Caissier,Commerce & Vente au détail,Écoute active et compréhension contextuelle,10,22,2.2
+Réceptionniste,Service Client & Support,Planification et gestion d'agenda,20,90,18.0
+Réceptionniste,Service Client & Support,Saisie de données et transcription,15,94,14.1
+Réceptionniste,Service Client & Support,"Classement, documentation et tenue de dossiers",12,92,11.0
+Réceptionniste,Service Client & Support,Décisions routinières basées sur des règles,10,82,8.2
+Réceptionniste,Service Client & Support,Traitement et transformation de données,8,88,7.0
+Réceptionniste,Service Client & Support,Communication verbale et présentations,18,25,4.5
+Réceptionniste,Service Client & Support,Écoute active et compréhension contextuelle,12,22,2.6
+Réceptionniste,Service Client & Support,Gestion de la relation client/parties prenantes,5,20,1.0
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Analyse de données et reconnaissance de patterns,15,78,11.7
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Coordination de projet et suivi,20,58,11.6
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Approvisionnement et achats,15,72,10.8
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Traitement et transformation de données,12,88,10.6
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Planification et gestion d'agenda,8,90,7.2
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Rédaction de rapports et documents,8,80,6.4
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Évaluation et gestion des risques,7,68,4.8
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Communication verbale et présentations,10,25,2.5
+Coordinateur chaîne d'approvisionnement,Manufacturier & Industriel,Gestion de la relation client/parties prenantes,5,20,1.0
+Support technique (Niveau 1),Service Client & Support,Décisions routinières basées sur des règles,20,82,16.4
+Support technique (Niveau 1),Service Client & Support,Recherche d'information et veille,15,85,12.8
+Support technique (Niveau 1),Service Client & Support,Saisie de données et transcription,10,94,9.4
+Support technique (Niveau 1),Service Client & Support,"Classement, documentation et tenue de dossiers",8,92,7.4
+Support technique (Niveau 1),Service Client & Support,Surveillance de processus et supervision,7,72,5.0
+Support technique (Niveau 1),Service Client & Support,Traitement et transformation de données,5,88,4.4
+Support technique (Niveau 1),Service Client & Support,Communication verbale et présentations,15,25,3.8
+Support technique (Niveau 1),Service Client & Support,Résolution créative de problèmes,8,35,2.8
+Support technique (Niveau 1),Service Client & Support,Écoute active et compréhension contextuelle,12,22,2.6
+Analyste en cybersécurité,Technologie & Informatique,Surveillance de sécurité informatique,30,60,18.0
+Analyste en cybersécurité,Technologie & Informatique,Analyse de données et reconnaissance de patterns,15,78,11.7
+Analyste en cybersécurité,Technologie & Informatique,Surveillance de processus et supervision,15,72,10.8
+Analyste en cybersécurité,Technologie & Informatique,Recherche d'information et veille,8,85,6.8
+Analyste en cybersécurité,Technologie & Informatique,Rédaction de rapports et documents,8,80,6.4
+Analyste en cybersécurité,Technologie & Informatique,Évaluation et gestion des risques,7,68,4.8
+Analyste en cybersécurité,Technologie & Informatique,Résolution créative de problèmes,10,35,3.5
+Analyste en cybersécurité,Technologie & Informatique,Communication verbale et présentations,7,25,1.8
+Opérateur de centrale électrique,Énergie & Services publics,Surveillance de processus et supervision,30,72,21.6
+Opérateur de centrale électrique,Énergie & Services publics,Décisions routinières basées sur des règles,15,82,12.3
+Opérateur de centrale électrique,Énergie & Services publics,Surveillance sécurité et conformité HSE,15,52,7.8
+Opérateur de centrale électrique,Énergie & Services publics,"Classement, documentation et tenue de dossiers",8,92,7.4
+Opérateur de centrale électrique,Énergie & Services publics,Tâches physiques prévisibles et répétitives,8,78,6.2
+Opérateur de centrale électrique,Énergie & Services publics,Maintenance et réparation d'équipement,12,30,3.6
+Opérateur de centrale électrique,Énergie & Services publics,Jugement complexe et planification stratégique,7,25,1.8
+Opérateur de centrale électrique,Énergie & Services publics,Intervention d'urgence et premiers secours,5,8,0.4
+Rédacteur publicitaire,Créatif & Médias,Création de contenu et copywriting,35,72,25.2
+Rédacteur publicitaire,Créatif & Médias,Rédaction de rapports et documents,20,80,16.0
+Rédacteur publicitaire,Créatif & Médias,Recherche d'information et veille,12,85,10.2
+Rédacteur publicitaire,Créatif & Médias,Résolution créative de problèmes,10,35,3.5
+Rédacteur publicitaire,Créatif & Médias,Écoute active et compréhension contextuelle,8,22,1.8
+Rédacteur publicitaire,Créatif & Médias,Communication verbale et présentations,7,25,1.8
+Rédacteur publicitaire,Créatif & Médias,Gestion de la relation client/parties prenantes,8,20,1.6
+Gestionnaire de médias sociaux,Marketing & Communication,Création de contenu et copywriting,25,72,18.0
+Gestionnaire de médias sociaux,Marketing & Communication,Analyse de données et reconnaissance de patterns,15,78,11.7
+Gestionnaire de médias sociaux,Marketing & Communication,Rédaction de rapports et documents,10,80,8.0
+Gestionnaire de médias sociaux,Marketing & Communication,Design visuel et mise en page,12,58,7.0
+Gestionnaire de médias sociaux,Marketing & Communication,Planification et gestion d'agenda,5,90,4.5
+Gestionnaire de médias sociaux,Marketing & Communication,Résolution créative de problèmes,8,35,2.8
+Gestionnaire de médias sociaux,Marketing & Communication,Recherche d'information et veille,3,85,2.5
+Gestionnaire de médias sociaux,Marketing & Communication,Communication verbale et présentations,7,25,1.8
+Gestionnaire de médias sociaux,Marketing & Communication,Gestion de la relation client/parties prenantes,8,20,1.6
+Gestionnaire de médias sociaux,Marketing & Communication,Écoute active et compréhension contextuelle,7,22,1.5
+Administrateur systèmes,Technologie & Informatique,Surveillance de processus et supervision,25,72,18.0
+Administrateur systèmes,Technologie & Informatique,Surveillance de sécurité informatique,15,60,9.0
+Administrateur systèmes,Technologie & Informatique,"Classement, documentation et tenue de dossiers",8,92,7.4
+Administrateur systèmes,Technologie & Informatique,Développement logiciel et programmation,10,65,6.5
+Administrateur systèmes,Technologie & Informatique,Rédaction de rapports et documents,7,80,5.6
+Administrateur systèmes,Technologie & Informatique,Maintenance et réparation d'équipement,15,30,4.5
+Administrateur systèmes,Technologie & Informatique,Résolution créative de problèmes,10,35,3.5
+Administrateur systèmes,Technologie & Informatique,Coordination de projet et suivi,5,58,2.9
+Administrateur systèmes,Technologie & Informatique,Communication verbale et présentations,5,25,1.2
+Ingénieur DevOps / Cloud,Technologie & Informatique,Développement logiciel et programmation,30,65,19.5
+Ingénieur DevOps / Cloud,Technologie & Informatique,Surveillance de processus et supervision,20,72,14.4
+Ingénieur DevOps / Cloud,Technologie & Informatique,Rédaction de rapports et documents,8,80,6.4
+Ingénieur DevOps / Cloud,Technologie & Informatique,Surveillance de sécurité informatique,10,60,6.0
+Ingénieur DevOps / Cloud,Technologie & Informatique,Coordination de projet et suivi,7,58,4.1
+Ingénieur DevOps / Cloud,Technologie & Informatique,Résolution créative de problèmes,10,35,3.5
+Ingénieur DevOps / Cloud,Technologie & Informatique,Maintenance et réparation d'équipement,8,30,2.4
+Ingénieur DevOps / Cloud,Technologie & Informatique,Communication verbale et présentations,7,25,1.8
+Camionneur (longue distance),Transport & Logistique,Conduite de véhicules et opération d'équipement lourd,50,55,27.5
+Camionneur (longue distance),Transport & Logistique,Surveillance de processus et supervision,12,72,8.6
+Camionneur (longue distance),Transport & Logistique,"Classement, documentation et tenue de dossiers",8,92,7.4
+Camionneur (longue distance),Transport & Logistique,Décisions routinières basées sur des règles,7,82,5.7
+Camionneur (longue distance),Transport & Logistique,Surveillance sécurité et conformité HSE,10,52,5.2
+Camionneur (longue distance),Transport & Logistique,Tâches physiques en environnement variable,8,22,1.8
+Camionneur (longue distance),Transport & Logistique,Maintenance et réparation d'équipement,5,30,1.5
+Gestionnaire e-commerce,Commerce & Vente au détail,Analyse de données et reconnaissance de patterns,20,78,15.6
+Gestionnaire e-commerce,Commerce & Vente au détail,Création de contenu et copywriting,15,72,10.8
+Gestionnaire e-commerce,Commerce & Vente au détail,Rédaction de rapports et documents,8,80,6.4
+Gestionnaire e-commerce,Commerce & Vente au détail,Coordination de projet et suivi,10,58,5.8
+Gestionnaire e-commerce,Commerce & Vente au détail,Design visuel et mise en page,10,58,5.8
+Gestionnaire e-commerce,Commerce & Vente au détail,Approvisionnement et achats,5,72,3.6
+Gestionnaire e-commerce,Commerce & Vente au détail,Développement logiciel et programmation,5,65,3.2
+Gestionnaire e-commerce,Commerce & Vente au détail,Jugement complexe et planification stratégique,12,25,3.0
+Gestionnaire e-commerce,Commerce & Vente au détail,Communication verbale et présentations,7,25,1.8
+Gestionnaire e-commerce,Commerce & Vente au détail,Gestion de la relation client/parties prenantes,8,20,1.6
+Réceptionniste d'hôtel,Hôtellerie & Restauration,Saisie de données et transcription,15,94,14.1
+Réceptionniste d'hôtel,Hôtellerie & Restauration,Planification et gestion d'agenda,15,90,13.5
+Réceptionniste d'hôtel,Hôtellerie & Restauration,Décisions routinières basées sur des règles,10,82,8.2
+Réceptionniste d'hôtel,Hôtellerie & Restauration,"Classement, documentation et tenue de dossiers",8,92,7.4
+Réceptionniste d'hôtel,Hôtellerie & Restauration,Communication verbale et présentations,20,25,5.0
+Réceptionniste d'hôtel,Hôtellerie & Restauration,Traitement et transformation de données,5,88,4.4
+Réceptionniste d'hôtel,Hôtellerie & Restauration,Écoute active et compréhension contextuelle,12,22,2.6
+Réceptionniste d'hôtel,Hôtellerie & Restauration,Gestion de la relation client/parties prenantes,10,20,2.0
+Réceptionniste d'hôtel,Hôtellerie & Restauration,Résolution de conflits et médiation,5,8,0.4
+Pharmacien,Santé & Médical,Évaluation de conformité réglementaire,15,72,10.8
+Pharmacien,Santé & Médical,Traitement et transformation de données,12,88,10.6
+Pharmacien,Santé & Médical,Diagnostic médical et jugement clinique,20,42,8.4
+Pharmacien,Santé & Médical,"Classement, documentation et tenue de dossiers",8,92,7.4
+Pharmacien,Santé & Médical,Inspection qualité et tests,10,72,7.2
+Pharmacien,Santé & Médical,Recherche d'information et veille,8,85,6.8
+Pharmacien,Santé & Médical,Communication verbale et présentations,12,25,3.0
+Pharmacien,Santé & Médical,Écoute active et compréhension contextuelle,10,22,2.2
+Pharmacien,Santé & Médical,Enseignement et formation,5,25,1.2
+Journaliste,Créatif & Médias,Rédaction de rapports et documents,25,80,20.0
+Journaliste,Créatif & Médias,Recherche d'information et veille,20,85,17.0
+Journaliste,Créatif & Médias,Création de contenu et copywriting,8,72,5.8
+Journaliste,Créatif & Médias,Analyse de données et reconnaissance de patterns,5,78,3.9
+Journaliste,Créatif & Médias,Résolution créative de problèmes,8,35,2.8
+Journaliste,Créatif & Médias,Écoute active et compréhension contextuelle,12,22,2.6
+Journaliste,Créatif & Médias,Communication verbale et présentations,10,25,2.5
+Journaliste,Créatif & Médias,Gestion de la relation client/parties prenantes,7,20,1.4
+Journaliste,Créatif & Médias,"Persuasion, vente et négociation",5,15,0.8
+Agent de centre d'appels,Service Client & Support,Saisie de données et transcription,15,94,14.1
+Agent de centre d'appels,Service Client & Support,Décisions routinières basées sur des règles,15,82,12.3
+Agent de centre d'appels,Service Client & Support,Traitement et transformation de données,10,88,8.8
+Agent de centre d'appels,Service Client & Support,Recherche d'information et veille,8,85,6.8
+Agent de centre d'appels,Service Client & Support,Communication verbale et présentations,20,25,5.0
+Agent de centre d'appels,Service Client & Support,"Classement, documentation et tenue de dossiers",5,92,4.6
+Agent de centre d'appels,Service Client & Support,Écoute active et compréhension contextuelle,15,22,3.3
+Agent de centre d'appels,Service Client & Support,Résolution de conflits et médiation,7,8,0.6
+Agent de centre d'appels,Service Client & Support,Soutien émotionnel et counseling,5,8,0.4
+Ingénieur logiciel,Technologie & Informatique,Développement logiciel et programmation,40,65,26.0
+Ingénieur logiciel,Technologie & Informatique,Rédaction de rapports et documents,8,80,6.4
+Ingénieur logiciel,Technologie & Informatique,Analyse de données et reconnaissance de patterns,7,78,5.5
+Ingénieur logiciel,Technologie & Informatique,Résolution créative de problèmes,15,35,5.2
+Ingénieur logiciel,Technologie & Informatique,Recherche d'information et veille,5,85,4.2
+Ingénieur logiciel,Technologie & Informatique,Conception de produits et architecture système,10,32,3.2
+Ingénieur logiciel,Technologie & Informatique,Coordination de projet et suivi,5,58,2.9
+Ingénieur logiciel,Technologie & Informatique,Communication verbale et présentations,5,25,1.2
+Ingénieur logiciel,Technologie & Informatique,Gestion de la relation client/parties prenantes,5,20,1.0
+Soudeur,Manufacturier & Industriel,Tâches physiques prévisibles et répétitives,25,78,19.5
+Soudeur,Manufacturier & Industriel,Motricité fine et travail de précision,35,35,12.2
+Soudeur,Manufacturier & Industriel,Inspection qualité et tests,10,72,7.2
+Soudeur,Manufacturier & Industriel,Surveillance sécurité et conformité HSE,10,52,5.2
+Soudeur,Manufacturier & Industriel,"Classement, documentation et tenue de dossiers",5,92,4.6
+Soudeur,Manufacturier & Industriel,Surveillance de processus et supervision,5,72,3.6
+Soudeur,Manufacturier & Industriel,Maintenance et réparation d'équipement,10,30,3.0
+Ouvrier agricole,Agriculture,Tâches physiques prévisibles et répétitives,35,78,27.3
+Ouvrier agricole,Agriculture,Conduite de véhicules et opération d'équipement lourd,15,55,8.2
+Ouvrier agricole,Agriculture,Surveillance de processus et supervision,8,72,5.8
+Ouvrier agricole,Agriculture,Tâches physiques en environnement variable,25,22,5.5
+Ouvrier agricole,Agriculture,Inspection qualité et tests,5,72,3.6
+Ouvrier agricole,Agriculture,Surveillance sécurité et conformité HSE,5,52,2.6
+Ouvrier agricole,Agriculture,Maintenance et réparation d'équipement,7,30,2.1
+Ingénieur pétrolier,Énergie & Services publics,Analyse de données et reconnaissance de patterns,15,78,11.7
+Ingénieur pétrolier,Énergie & Services publics,Analyse mathématique et quantitative,12,82,9.8
+Ingénieur pétrolier,Énergie & Services publics,Rédaction de rapports et documents,10,80,8.0
+Ingénieur pétrolier,Énergie & Services publics,Évaluation et gestion des risques,8,68,5.4
+Ingénieur pétrolier,Énergie & Services publics,Coordination de projet et suivi,8,58,4.6
+Ingénieur pétrolier,Énergie & Services publics,Jugement complexe et planification stratégique,15,25,3.8
+Ingénieur pétrolier,Énergie & Services publics,Recherche scientifique et expérimentation,12,30,3.6
+Ingénieur pétrolier,Énergie & Services publics,Conception de produits et architecture système,10,32,3.2
+Ingénieur pétrolier,Énergie & Services publics,Surveillance sécurité et conformité HSE,5,52,2.6
+Ingénieur pétrolier,Énergie & Services publics,Communication verbale et présentations,5,25,1.2
+Ingénieur civil,Construction & Métiers,Analyse mathématique et quantitative,15,82,12.3
+Ingénieur civil,Construction & Métiers,Rédaction de rapports et documents,10,80,8.0
+Ingénieur civil,Construction & Métiers,Analyse de données et reconnaissance de patterns,10,78,7.8
+Ingénieur civil,Construction & Métiers,Conception de produits et architecture système,20,32,6.4
+Ingénieur civil,Construction & Métiers,Évaluation de conformité réglementaire,8,72,5.8
+Ingénieur civil,Construction & Métiers,Coordination de projet et suivi,8,58,4.6
+Ingénieur civil,Construction & Métiers,Jugement complexe et planification stratégique,12,25,3.0
+Ingénieur civil,Construction & Métiers,Surveillance sécurité et conformité HSE,5,52,2.6
+Ingénieur civil,Construction & Métiers,Communication verbale et présentations,7,25,1.8
+Ingénieur civil,Construction & Métiers,Résolution créative de problèmes,5,35,1.8
+Ingénieur industriel,Manufacturier & Industriel,Analyse de données et reconnaissance de patterns,20,78,15.6
+Ingénieur industriel,Manufacturier & Industriel,Surveillance de processus et supervision,10,72,7.2
+Ingénieur industriel,Manufacturier & Industriel,Rédaction de rapports et documents,8,80,6.4
+Ingénieur industriel,Manufacturier & Industriel,Modélisation statistique et prédictive,8,75,6.0
+Ingénieur industriel,Manufacturier & Industriel,Résolution créative de problèmes,15,35,5.2
+Ingénieur industriel,Manufacturier & Industriel,Conception de produits et architecture système,15,32,4.8
+Ingénieur industriel,Manufacturier & Industriel,Coordination de projet et suivi,8,58,4.6
+Ingénieur industriel,Manufacturier & Industriel,Communication verbale et présentations,8,25,2.0
+Ingénieur industriel,Manufacturier & Industriel,Jugement complexe et planification stratégique,8,25,2.0
+Représentant du service à la clientèle,Service Client & Support,Décisions routinières basées sur des règles,15,82,12.3
+Représentant du service à la clientèle,Service Client & Support,Saisie de données et transcription,12,94,11.3
+Représentant du service à la clientèle,Service Client & Support,Traitement et transformation de données,8,88,7.0
+Représentant du service à la clientèle,Service Client & Support,Recherche d'information et veille,7,85,6.0
+Représentant du service à la clientèle,Service Client & Support,"Classement, documentation et tenue de dossiers",6,92,5.5
+Représentant du service à la clientèle,Service Client & Support,Communication verbale et présentations,20,25,5.0
+Représentant du service à la clientèle,Service Client & Support,Écoute active et compréhension contextuelle,15,22,3.3
+Représentant du service à la clientèle,Service Client & Support,Résolution de conflits et médiation,10,8,0.8
+Représentant du service à la clientèle,Service Client & Support,Soutien émotionnel et counseling,7,8,0.6
+Radiologue,Santé & Médical,Diagnostic médical et jugement clinique,40,42,16.8
+Radiologue,Santé & Médical,Analyse de données et reconnaissance de patterns,20,78,15.6
+Radiologue,Santé & Médical,Rédaction de rapports et documents,10,80,8.0
+Radiologue,Santé & Médical,Recherche d'information et veille,7,85,6.0
+Radiologue,Santé & Médical,Jugement complexe et planification stratégique,10,25,2.5
+Radiologue,Santé & Médical,Communication verbale et présentations,8,25,2.0
+Radiologue,Santé & Médical,Mentorat et développement des personnes,5,12,0.6
+Urbaniste,Gouvernement & Administration publique,Rédaction de rapports et documents,12,80,9.6
+Urbaniste,Gouvernement & Administration publique,Analyse de données et reconnaissance de patterns,12,78,9.4
+Urbaniste,Gouvernement & Administration publique,Recherche d'information et veille,8,85,6.8
+Urbaniste,Gouvernement & Administration publique,Évaluation de conformité réglementaire,8,72,5.8
+Urbaniste,Gouvernement & Administration publique,Design visuel et mise en page,8,58,4.6
+Urbaniste,Gouvernement & Administration publique,Jugement complexe et planification stratégique,15,25,3.8
+Urbaniste,Gouvernement & Administration publique,Conception de produits et architecture système,10,32,3.2
+Urbaniste,Gouvernement & Administration publique,Communication verbale et présentations,12,25,3.0
+Urbaniste,Gouvernement & Administration publique,Coordination de projet et suivi,5,58,2.9
+Urbaniste,Gouvernement & Administration publique,Gestion de la relation client/parties prenantes,10,20,2.0
+Designer graphique,Créatif & Médias,Design visuel et mise en page,40,58,23.2
+Designer graphique,Créatif & Médias,Création de contenu et copywriting,15,72,10.8
+Designer graphique,Créatif & Médias,Recherche d'information et veille,5,85,4.2
+Designer graphique,Créatif & Médias,Résolution créative de problèmes,12,35,4.2
+Designer graphique,Créatif & Médias,Développement logiciel et programmation,5,65,3.2
+Designer graphique,Créatif & Médias,Écoute active et compréhension contextuelle,8,22,1.8
+Designer graphique,Créatif & Médias,Communication verbale et présentations,7,25,1.8
+Designer graphique,Créatif & Médias,Gestion de la relation client/parties prenantes,8,20,1.6
+Chercheur scientifique,Science & Recherche,Analyse de données et reconnaissance de patterns,15,78,11.7
+Chercheur scientifique,Science & Recherche,Rédaction de rapports et documents,12,80,9.6
+Chercheur scientifique,Science & Recherche,Recherche scientifique et expérimentation,30,30,9.0
+Chercheur scientifique,Science & Recherche,Recherche d'information et veille,10,85,8.5
+Chercheur scientifique,Science & Recherche,Modélisation statistique et prédictive,8,75,6.0
+Chercheur scientifique,Science & Recherche,Innovation et idéation,7,30,2.1
+Chercheur scientifique,Science & Recherche,Jugement complexe et planification stratégique,8,25,2.0
+Chercheur scientifique,Science & Recherche,Communication verbale et présentations,5,25,1.2
+Chercheur scientifique,Science & Recherche,Mentorat et développement des personnes,5,12,0.6
+Agronome / Scientifique agricole,Agriculture,Analyse de données et reconnaissance de patterns,15,78,11.7
+Agronome / Scientifique agricole,Agriculture,Recherche d'information et veille,10,85,8.5
+Agronome / Scientifique agricole,Agriculture,Rédaction de rapports et documents,10,80,8.0
+Agronome / Scientifique agricole,Agriculture,Recherche scientifique et expérimentation,25,30,7.5
+Agronome / Scientifique agricole,Agriculture,Surveillance de processus et supervision,8,72,5.8
+Agronome / Scientifique agricole,Agriculture,Jugement complexe et planification stratégique,12,25,3.0
+Agronome / Scientifique agricole,Agriculture,Communication verbale et présentations,7,25,1.8
+Agronome / Scientifique agricole,Agriculture,Tâches physiques en environnement variable,7,22,1.5
+Agronome / Scientifique agricole,Agriculture,Enseignement et formation,6,25,1.5
+Monteur vidéo,Créatif & Médias,Création artistique et musicale,30,48,14.4
+Monteur vidéo,Créatif & Médias,Développement logiciel et programmation,15,65,9.8
+Monteur vidéo,Créatif & Médias,Création de contenu et copywriting,12,72,8.6
+Monteur vidéo,Créatif & Médias,Design visuel et mise en page,8,58,4.6
+Monteur vidéo,Créatif & Médias,Résolution créative de problèmes,12,35,4.2
+Monteur vidéo,Créatif & Médias,Coordination de projet et suivi,7,58,4.1
+Monteur vidéo,Créatif & Médias,Écoute active et compréhension contextuelle,8,22,1.8
+Monteur vidéo,Créatif & Médias,Gestion de la relation client/parties prenantes,8,20,1.6
+Recruteur,Ressources Humaines,Recherche d'information et veille,12,85,10.2
+Recruteur,Ressources Humaines,Planification et gestion d'agenda,8,90,7.2
+Recruteur,Ressources Humaines,Traitement et transformation de données,8,88,7.0
+Recruteur,Ressources Humaines,Rédaction de rapports et documents,8,80,6.4
+Recruteur,Ressources Humaines,"Classement, documentation et tenue de dossiers",5,92,4.6
+Recruteur,Ressources Humaines,Communication verbale et présentations,15,25,3.8
+Recruteur,Ressources Humaines,Écoute active et compréhension contextuelle,15,22,3.3
+Recruteur,Ressources Humaines,Gestion de la relation client/parties prenantes,10,20,2.0
+Recruteur,Ressources Humaines,"Persuasion, vente et négociation",12,15,1.8
+Recruteur,Ressources Humaines,Jugement complexe et planification stratégique,7,25,1.8
+Organisateur d'événements,Hôtellerie & Restauration,Coordination de projet et suivi,20,58,11.6
+Organisateur d'événements,Hôtellerie & Restauration,Planification et gestion d'agenda,10,90,9.0
+Organisateur d'événements,Hôtellerie & Restauration,Approvisionnement et achats,8,72,5.8
+Organisateur d'événements,Hôtellerie & Restauration,Rédaction de rapports et documents,7,80,5.6
+Organisateur d'événements,Hôtellerie & Restauration,Résolution créative de problèmes,10,35,3.5
+Organisateur d'événements,Hôtellerie & Restauration,Évaluation et gestion des risques,5,68,3.4
+Organisateur d'événements,Hôtellerie & Restauration,Gestion de la relation client/parties prenantes,15,20,3.0
+Organisateur d'événements,Hôtellerie & Restauration,Communication verbale et présentations,12,25,3.0
+Organisateur d'événements,Hôtellerie & Restauration,Jugement complexe et planification stratégique,5,25,1.2
+Organisateur d'événements,Hôtellerie & Restauration,"Persuasion, vente et négociation",8,15,1.2
+Gestionnaire immobilier,Immobilier,Planification et gestion d'agenda,8,90,7.2
+Gestionnaire immobilier,Immobilier,Comptabilité courante et tenue de livres,8,90,7.2
+Gestionnaire immobilier,Immobilier,"Classement, documentation et tenue de dossiers",7,92,6.4
+Gestionnaire immobilier,Immobilier,Évaluation de conformité réglementaire,7,72,5.0
+Gestionnaire immobilier,Immobilier,Approvisionnement et achats,7,72,5.0
+Gestionnaire immobilier,Immobilier,Rédaction de rapports et documents,5,80,4.0
+Gestionnaire immobilier,Immobilier,Gestion de la relation client/parties prenantes,18,20,3.6
+Gestionnaire immobilier,Immobilier,Maintenance et réparation d'équipement,10,30,3.0
+Gestionnaire immobilier,Immobilier,Communication verbale et présentations,10,25,2.5
+Gestionnaire immobilier,Immobilier,Jugement complexe et planification stratégique,8,25,2.0
+Gestionnaire immobilier,Immobilier,Résolution de conflits et médiation,12,8,1.0
+Ingénieur biomédical,Science & Recherche,Analyse de données et reconnaissance de patterns,10,78,7.8
+Ingénieur biomédical,Science & Recherche,Développement logiciel et programmation,10,65,6.5
+Ingénieur biomédical,Science & Recherche,Conception de produits et architecture système,20,32,6.4
+Ingénieur biomédical,Science & Recherche,Rédaction de rapports et documents,8,80,6.4
+Ingénieur biomédical,Science & Recherche,Analyse mathématique et quantitative,7,82,5.7
+Ingénieur biomédical,Science & Recherche,Recherche scientifique et expérimentation,15,30,4.5
+Ingénieur biomédical,Science & Recherche,Résolution créative de problèmes,12,35,4.2
+Ingénieur biomédical,Science & Recherche,Jugement complexe et planification stratégique,8,25,2.0
+Ingénieur biomédical,Science & Recherche,Innovation et idéation,5,30,1.5
+Ingénieur biomédical,Science & Recherche,Communication verbale et présentations,5,25,1.2
+Banquier d'investissement,Finance & Banque,Analyse de données et reconnaissance de patterns,15,78,11.7
+Banquier d'investissement,Finance & Banque,Rédaction de rapports et documents,10,80,8.0
+Banquier d'investissement,Finance & Banque,Analyse mathématique et quantitative,8,82,6.6
+Banquier d'investissement,Finance & Banque,Planification et gestion d'agenda,5,90,4.5
+Banquier d'investissement,Finance & Banque,Gestion de la relation client/parties prenantes,20,20,4.0
+Banquier d'investissement,Finance & Banque,Jugement complexe et planification stratégique,15,25,3.8
+Banquier d'investissement,Finance & Banque,Évaluation et gestion des risques,5,68,3.4
+Banquier d'investissement,Finance & Banque,Communication verbale et présentations,10,25,2.5
+Banquier d'investissement,Finance & Banque,"Persuasion, vente et négociation",12,15,1.8
+Designer UX/UI,Technologie & Informatique,Design visuel et mise en page,30,58,17.4
+Designer UX/UI,Technologie & Informatique,Recherche d'information et veille,8,85,6.8
+Designer UX/UI,Technologie & Informatique,Conception de produits et architecture système,20,32,6.4
+Designer UX/UI,Technologie & Informatique,Résolution créative de problèmes,12,35,4.2
+Designer UX/UI,Technologie & Informatique,Rédaction de rapports et documents,5,80,4.0
+Designer UX/UI,Technologie & Informatique,Écoute active et compréhension contextuelle,10,22,2.2
+Designer UX/UI,Technologie & Informatique,Communication verbale et présentations,8,25,2.0
+Designer UX/UI,Technologie & Informatique,Gestion de la relation client/parties prenantes,7,20,1.4
+Avocat,Juridique,Analyse juridique et recherche de jurisprudence,25,62,15.5
+Avocat,Juridique,Rédaction de rapports et documents,15,80,12.0
+Avocat,Juridique,Recherche d'information et veille,7,85,6.0
+Avocat,Juridique,Communication verbale et présentations,15,25,3.8
+Avocat,Juridique,Gestion de la relation client/parties prenantes,10,20,2.0
+Avocat,Juridique,Jugement complexe et planification stratégique,8,25,2.0
+Avocat,Juridique,"Persuasion, vente et négociation",10,15,1.5
+Avocat,Juridique,Écoute active et compréhension contextuelle,5,22,1.1
+Avocat,Juridique,Résolution de conflits et médiation,5,8,0.4
+Technicien de maintenance,Manufacturier & Industriel,Surveillance de processus et supervision,15,72,10.8
+Technicien de maintenance,Manufacturier & Industriel,Maintenance et réparation d'équipement,35,30,10.5
+Technicien de maintenance,Manufacturier & Industriel,"Classement, documentation et tenue de dossiers",7,92,6.4
+Technicien de maintenance,Manufacturier & Industriel,Surveillance sécurité et conformité HSE,8,52,4.2
+Technicien de maintenance,Manufacturier & Industriel,Inspection qualité et tests,5,72,3.6
+Technicien de maintenance,Manufacturier & Industriel,Résolution créative de problèmes,10,35,3.5
+Technicien de maintenance,Manufacturier & Industriel,Tâches physiques en environnement variable,15,22,3.3
+Technicien de maintenance,Manufacturier & Industriel,Communication verbale et présentations,5,25,1.2
+Spécialiste en relations publiques,Marketing & Communication,Rédaction de rapports et documents,20,80,16.0
+Spécialiste en relations publiques,Marketing & Communication,Création de contenu et copywriting,12,72,8.6
+Spécialiste en relations publiques,Marketing & Communication,Recherche d'information et veille,8,85,6.8
+Spécialiste en relations publiques,Marketing & Communication,Gestion de la relation client/parties prenantes,15,20,3.0
+Spécialiste en relations publiques,Marketing & Communication,Communication verbale et présentations,12,25,3.0
+Spécialiste en relations publiques,Marketing & Communication,Écoute active et compréhension contextuelle,8,22,1.8
+Spécialiste en relations publiques,Marketing & Communication,Jugement complexe et planification stratégique,7,25,1.8
+Spécialiste en relations publiques,Marketing & Communication,"Persuasion, vente et négociation",10,15,1.5
+Spécialiste en relations publiques,Marketing & Communication,Résolution de conflits et médiation,8,8,0.6
+Pilote commercial,Transport & Logistique,Conduite de véhicules et opération d'équipement lourd,30,55,16.5
+Pilote commercial,Transport & Logistique,Surveillance de processus et supervision,20,72,14.4
+Pilote commercial,Transport & Logistique,Surveillance sécurité et conformité HSE,8,52,4.2
+Pilote commercial,Transport & Logistique,Jugement complexe et planification stratégique,15,25,3.8
+Pilote commercial,Transport & Logistique,Communication verbale et présentations,10,25,2.5
+Pilote commercial,Transport & Logistique,Leadership d'équipe et gestion de personnel,7,12,0.8
+Pilote commercial,Transport & Logistique,Intervention d'urgence et premiers secours,10,8,0.8
+Chef de projet TI,Technologie & Informatique,Coordination de projet et suivi,25,58,14.5
+Chef de projet TI,Technologie & Informatique,Rédaction de rapports et documents,10,80,8.0
+Chef de projet TI,Technologie & Informatique,Planification et gestion d'agenda,8,90,7.2
+Chef de projet TI,Technologie & Informatique,Évaluation et gestion des risques,5,68,3.4
+Chef de projet TI,Technologie & Informatique,Communication verbale et présentations,12,25,3.0
+Chef de projet TI,Technologie & Informatique,Gestion de la relation client/parties prenantes,12,20,2.4
+Chef de projet TI,Technologie & Informatique,Jugement complexe et planification stratégique,8,25,2.0
+Chef de projet TI,Technologie & Informatique,Leadership d'équipe et gestion de personnel,15,12,1.8
+Chef de projet TI,Technologie & Informatique,Résolution de conflits et médiation,5,8,0.4
+Vendeur au détail,Commerce & Vente au détail,Tâches physiques prévisibles et répétitives,12,78,9.4
+Vendeur au détail,Commerce & Vente au détail,Traitement et transformation de données,8,88,7.0
+Vendeur au détail,Commerce & Vente au détail,Décisions routinières basées sur des règles,8,82,6.6
+Vendeur au détail,Commerce & Vente au détail,"Classement, documentation et tenue de dossiers",7,92,6.4
+Vendeur au détail,Commerce & Vente au détail,Communication verbale et présentations,20,25,5.0
+Vendeur au détail,Commerce & Vente au détail,Écoute active et compréhension contextuelle,15,22,3.3
+Vendeur au détail,Commerce & Vente au détail,"Persuasion, vente et négociation",20,15,3.0
+Vendeur au détail,Commerce & Vente au détail,Gestion de la relation client/parties prenantes,10,20,2.0
+Directeur de construction,Construction & Métiers,Coordination de projet et suivi,20,58,11.6
+Directeur de construction,Construction & Métiers,Planification et gestion d'agenda,8,90,7.2
+Directeur de construction,Construction & Métiers,Évaluation et gestion des risques,8,68,5.4
+Directeur de construction,Construction & Métiers,Surveillance sécurité et conformité HSE,10,52,5.2
+Directeur de construction,Construction & Métiers,Rédaction de rapports et documents,5,80,4.0
+Directeur de construction,Construction & Métiers,Jugement complexe et planification stratégique,12,25,3.0
+Directeur de construction,Construction & Métiers,Communication verbale et présentations,10,25,2.5
+Directeur de construction,Construction & Métiers,Leadership d'équipe et gestion de personnel,15,12,1.8
+Directeur de construction,Construction & Métiers,Gestion de la relation client/parties prenantes,7,20,1.4
+Directeur de construction,Construction & Métiers,Résolution de conflits et médiation,5,8,0.4
+Professeur d'université,Éducation,Rédaction de rapports et documents,15,80,12.0
+Professeur d'université,Éducation,Recherche d'information et veille,10,85,8.5
+Professeur d'université,Éducation,Recherche scientifique et expérimentation,20,30,6.0
+Professeur d'université,Éducation,Création de contenu et copywriting,7,72,5.0
+Professeur d'université,Éducation,Enseignement et formation,20,25,5.0
+Professeur d'université,Éducation,Communication verbale et présentations,8,25,2.0
+Professeur d'université,Éducation,Innovation et idéation,5,30,1.5
+Professeur d'université,Éducation,Jugement complexe et planification stratégique,5,25,1.2
+Professeur d'université,Éducation,Mentorat et développement des personnes,10,12,1.2
+Serveur,Hôtellerie & Restauration,Tâches physiques prévisibles et répétitives,15,78,11.7
+Serveur,Hôtellerie & Restauration,Préparation alimentaire et service,15,45,6.8
+Serveur,Hôtellerie & Restauration,Saisie de données et transcription,7,94,6.6
+Serveur,Hôtellerie & Restauration,Décisions routinières basées sur des règles,8,82,6.6
+Serveur,Hôtellerie & Restauration,Communication verbale et présentations,20,25,5.0
+Serveur,Hôtellerie & Restauration,Écoute active et compréhension contextuelle,15,22,3.3
+Serveur,Hôtellerie & Restauration,"Persuasion, vente et négociation",10,15,1.5
+Serveur,Hôtellerie & Restauration,Soutien émotionnel et counseling,5,8,0.4
+Serveur,Hôtellerie & Restauration,Résolution de conflits et médiation,5,8,0.4
+Spécialiste en formation,Ressources Humaines,Création de contenu et copywriting,15,72,10.8
+Spécialiste en formation,Ressources Humaines,Enseignement et formation,25,25,6.2
+Spécialiste en formation,Ressources Humaines,Rédaction de rapports et documents,7,80,5.6
+Spécialiste en formation,Ressources Humaines,Recherche d'information et veille,5,85,4.2
+Spécialiste en formation,Ressources Humaines,Coordination de projet et suivi,7,58,4.1
+Spécialiste en formation,Ressources Humaines,Communication verbale et présentations,12,25,3.0
+Spécialiste en formation,Ressources Humaines,Résolution créative de problèmes,8,35,2.8
+Spécialiste en formation,Ressources Humaines,Analyse de données et reconnaissance de patterns,3,78,2.3
+Spécialiste en formation,Ressources Humaines,Écoute active et compréhension contextuelle,8,22,1.8
+Spécialiste en formation,Ressources Humaines,Mentorat et développement des personnes,10,12,1.2
+Agent immobilier,Immobilier,Analyse de données et reconnaissance de patterns,10,78,7.8
+Agent immobilier,Immobilier,Recherche d'information et veille,7,85,6.0
+Agent immobilier,Immobilier,Rédaction de rapports et documents,7,80,5.6
+Agent immobilier,Immobilier,"Classement, documentation et tenue de dossiers",5,92,4.6
+Agent immobilier,Immobilier,Planification et gestion d'agenda,5,90,4.5
+Agent immobilier,Immobilier,Gestion de la relation client/parties prenantes,20,20,4.0
+Agent immobilier,Immobilier,Communication verbale et présentations,15,25,3.8
+Agent immobilier,Immobilier,"Persuasion, vente et négociation",18,15,2.7
+Agent immobilier,Immobilier,Écoute active et compréhension contextuelle,10,22,2.2
+Agent immobilier,Immobilier,Jugement complexe et planification stratégique,3,25,0.8
+Musicien / Compositeur,Créatif & Médias,Création artistique et musicale,45,48,21.6
+Musicien / Compositeur,Créatif & Médias,Création de contenu et copywriting,8,72,5.8
+Musicien / Compositeur,Créatif & Médias,Résolution créative de problèmes,15,35,5.2
+Musicien / Compositeur,Créatif & Médias,Motricité fine et travail de précision,12,35,4.2
+Musicien / Compositeur,Créatif & Médias,Communication verbale et présentations,8,25,2.0
+Musicien / Compositeur,Créatif & Médias,Enseignement et formation,7,25,1.8
+Musicien / Compositeur,Créatif & Médias,Gestion de la relation client/parties prenantes,5,20,1.0
+Technicien éolien,Énergie & Services publics,Maintenance et réparation d'équipement,30,30,9.0
+Technicien éolien,Énergie & Services publics,Surveillance de processus et supervision,10,72,7.2
+Technicien éolien,Énergie & Services publics,Surveillance sécurité et conformité HSE,12,52,6.2
+Technicien éolien,Énergie & Services publics,Inspection qualité et tests,8,72,5.8
+Technicien éolien,Énergie & Services publics,Tâches physiques en environnement variable,25,22,5.5
+Technicien éolien,Énergie & Services publics,"Classement, documentation et tenue de dossiers",5,92,4.6
+Technicien éolien,Énergie & Services publics,Résolution créative de problèmes,5,35,1.8
+Technicien éolien,Énergie & Services publics,Communication verbale et présentations,5,25,1.2
+Architecte,Construction & Métiers,Design visuel et mise en page,15,58,8.7
+Architecte,Construction & Métiers,Conception de produits et architecture système,25,32,8.0
+Architecte,Construction & Métiers,Rédaction de rapports et documents,8,80,6.4
+Architecte,Construction & Métiers,Résolution créative de problèmes,12,35,4.2
+Architecte,Construction & Métiers,Évaluation de conformité réglementaire,5,72,3.6
+Architecte,Construction & Métiers,Coordination de projet et suivi,5,58,2.9
+Architecte,Construction & Métiers,Gestion de la relation client/parties prenantes,10,20,2.0
+Architecte,Construction & Métiers,Communication verbale et présentations,8,25,2.0
+Architecte,Construction & Métiers,Jugement complexe et planification stratégique,7,25,1.8
+Architecte,Construction & Métiers,Innovation et idéation,5,30,1.5
+Directeur d'usine,Manufacturier & Industriel,Surveillance de processus et supervision,12,72,8.6
+Directeur d'usine,Manufacturier & Industriel,Coordination de projet et suivi,10,58,5.8
+Directeur d'usine,Manufacturier & Industriel,Évaluation et gestion des risques,8,68,5.4
+Directeur d'usine,Manufacturier & Industriel,Surveillance sécurité et conformité HSE,8,52,4.2
+Directeur d'usine,Manufacturier & Industriel,Rédaction de rapports et documents,5,80,4.0
+Directeur d'usine,Manufacturier & Industriel,Jugement complexe et planification stratégique,15,25,3.8
+Directeur d'usine,Manufacturier & Industriel,Approvisionnement et achats,5,72,3.6
+Directeur d'usine,Manufacturier & Industriel,Communication verbale et présentations,10,25,2.5
+Directeur d'usine,Manufacturier & Industriel,Leadership d'équipe et gestion de personnel,20,12,2.4
+Directeur d'usine,Manufacturier & Industriel,Résolution de conflits et médiation,7,8,0.6
+Technicien de service sur le terrain,Service Client & Support,Maintenance et réparation d'équipement,25,30,7.5
+Technicien de service sur le terrain,Service Client & Support,"Classement, documentation et tenue de dossiers",7,92,6.4
+Technicien de service sur le terrain,Service Client & Support,Surveillance de processus et supervision,8,72,5.8
+Technicien de service sur le terrain,Service Client & Support,Résolution créative de problèmes,12,35,4.2
+Technicien de service sur le terrain,Service Client & Support,Surveillance sécurité et conformité HSE,7,52,3.6
+Technicien de service sur le terrain,Service Client & Support,Inspection qualité et tests,5,72,3.6
+Technicien de service sur le terrain,Service Client & Support,Tâches physiques en environnement variable,15,22,3.3
+Technicien de service sur le terrain,Service Client & Support,Rédaction de rapports et documents,3,80,2.4
+Technicien de service sur le terrain,Service Client & Support,Gestion de la relation client/parties prenantes,10,20,2.0
+Technicien de service sur le terrain,Service Client & Support,Communication verbale et présentations,8,25,2.0
+Contrôleur aérien,Transport & Logistique,Surveillance de processus et supervision,20,72,14.4
+Contrôleur aérien,Transport & Logistique,Décisions routinières basées sur des règles,10,82,8.2
+Contrôleur aérien,Transport & Logistique,Jugement complexe et planification stratégique,25,25,6.2
+Contrôleur aérien,Transport & Logistique,Surveillance sécurité et conformité HSE,10,52,5.2
+Contrôleur aérien,Transport & Logistique,Communication verbale et présentations,15,25,3.8
+Contrôleur aérien,Transport & Logistique,Écoute active et compréhension contextuelle,10,22,2.2
+Contrôleur aérien,Transport & Logistique,Intervention d'urgence et premiers secours,10,8,0.8
+Chef cuisinier,Hôtellerie & Restauration,Préparation alimentaire et service,30,45,13.5
+Chef cuisinier,Hôtellerie & Restauration,Inspection qualité et tests,10,72,7.2
+Chef cuisinier,Hôtellerie & Restauration,Approvisionnement et achats,8,72,5.8
+Chef cuisinier,Hôtellerie & Restauration,Résolution créative de problèmes,12,35,4.2
+Chef cuisinier,Hôtellerie & Restauration,Surveillance sécurité et conformité HSE,5,52,2.6
+Chef cuisinier,Hôtellerie & Restauration,Tâches physiques en environnement variable,8,22,1.8
+Chef cuisinier,Hôtellerie & Restauration,Leadership d'équipe et gestion de personnel,12,12,1.4
+Chef cuisinier,Hôtellerie & Restauration,Communication verbale et présentations,5,25,1.2
+Chef cuisinier,Hôtellerie & Restauration,Innovation et idéation,3,30,0.9
+Chef cuisinier,Hôtellerie & Restauration,Mentorat et développement des personnes,7,12,0.8
+Directeur marketing,Marketing & Communication,Analyse de données et reconnaissance de patterns,10,78,7.8
+Directeur marketing,Marketing & Communication,Création de contenu et copywriting,8,72,5.8
+Directeur marketing,Marketing & Communication,Rédaction de rapports et documents,7,80,5.6
+Directeur marketing,Marketing & Communication,Coordination de projet et suivi,8,58,4.6
+Directeur marketing,Marketing & Communication,Jugement complexe et planification stratégique,15,25,3.8
+Directeur marketing,Marketing & Communication,Résolution créative de problèmes,8,35,2.8
+Directeur marketing,Marketing & Communication,Communication verbale et présentations,10,25,2.5
+Directeur marketing,Marketing & Communication,Gestion de la relation client/parties prenantes,12,20,2.4
+Directeur marketing,Marketing & Communication,Innovation et idéation,5,30,1.5
+Directeur marketing,Marketing & Communication,Leadership d'équipe et gestion de personnel,10,12,1.2
+Directeur marketing,Marketing & Communication,"Persuasion, vente et négociation",7,15,1.1
+Juge,Juridique,Analyse juridique et recherche de jurisprudence,20,62,12.4
+Juge,Juridique,Rédaction de rapports et documents,10,80,8.0
+Juge,Juridique,Jugement complexe et planification stratégique,30,25,7.5
+Juge,Juridique,Recherche d'information et veille,5,85,4.2
+Juge,Juridique,Écoute active et compréhension contextuelle,12,22,2.6
+Juge,Juridique,Communication verbale et présentations,10,25,2.5
+Juge,Juridique,Résolution de conflits et médiation,8,8,0.6
+Juge,Juridique,Leadership d'équipe et gestion de personnel,5,12,0.6
+Conseiller financier,Finance & Banque,Analyse de données et reconnaissance de patterns,12,78,9.4
+Conseiller financier,Finance & Banque,Évaluation et gestion des risques,8,68,5.4
+Conseiller financier,Finance & Banque,Gestion de la relation client/parties prenantes,25,20,5.0
+Conseiller financier,Finance & Banque,Rédaction de rapports et documents,5,80,4.0
+Conseiller financier,Finance & Banque,Jugement complexe et planification stratégique,15,25,3.8
+Conseiller financier,Finance & Banque,Évaluation de conformité réglementaire,5,72,3.6
+Conseiller financier,Finance & Banque,Communication verbale et présentations,12,25,3.0
+Conseiller financier,Finance & Banque,Écoute active et compréhension contextuelle,8,22,1.8
+Conseiller financier,Finance & Banque,"Persuasion, vente et négociation",10,15,1.5
+Électricien,Construction & Métiers,Motricité fine et travail de précision,20,35,7.0
+Électricien,Construction & Métiers,Tâches physiques en environnement variable,30,22,6.6
+Électricien,Construction & Métiers,Surveillance sécurité et conformité HSE,10,52,5.2
+Électricien,Construction & Métiers,Résolution créative de problèmes,12,35,4.2
+Électricien,Construction & Métiers,Évaluation de conformité réglementaire,5,72,3.6
+Électricien,Construction & Métiers,Inspection qualité et tests,5,72,3.6
+Électricien,Construction & Métiers,Maintenance et réparation d'équipement,10,30,3.0
+Électricien,Construction & Métiers,"Classement, documentation et tenue de dossiers",3,92,2.8
+Électricien,Construction & Métiers,Communication verbale et présentations,5,25,1.2
+Gérant de magasin,Commerce & Vente au détail,Planification et gestion d'agenda,8,90,7.2
+Gérant de magasin,Commerce & Vente au détail,Analyse de données et reconnaissance de patterns,8,78,6.2
+Gérant de magasin,Commerce & Vente au détail,Approvisionnement et achats,7,72,5.0
+Gérant de magasin,Commerce & Vente au détail,Rédaction de rapports et documents,5,80,4.0
+Gérant de magasin,Commerce & Vente au détail,Communication verbale et présentations,12,25,3.0
+Gérant de magasin,Commerce & Vente au détail,Surveillance sécurité et conformité HSE,5,52,2.6
+Gérant de magasin,Commerce & Vente au détail,Jugement complexe et planification stratégique,10,25,2.5
+Gérant de magasin,Commerce & Vente au détail,Leadership d'équipe et gestion de personnel,20,12,2.4
+Gérant de magasin,Commerce & Vente au détail,Gestion de la relation client/parties prenantes,12,20,2.4
+Gérant de magasin,Commerce & Vente au détail,Résolution de conflits et médiation,8,8,0.6
+Gérant de magasin,Commerce & Vente au détail,Mentorat et développement des personnes,5,12,0.6
+Chirurgien,Santé & Médical,Motricité fine et travail de précision,30,35,10.5
+Chirurgien,Santé & Médical,Diagnostic médical et jugement clinique,20,42,8.4
+Chirurgien,Santé & Médical,Rédaction de rapports et documents,7,80,5.6
+Chirurgien,Santé & Médical,Recherche d'information et veille,5,85,4.2
+Chirurgien,Santé & Médical,Jugement complexe et planification stratégique,15,25,3.8
+Chirurgien,Santé & Médical,Communication verbale et présentations,8,25,2.0
+Chirurgien,Santé & Médical,Leadership d'équipe et gestion de personnel,7,12,0.8
+Chirurgien,Santé & Médical,Mentorat et développement des personnes,5,12,0.6
+Chirurgien,Santé & Médical,Intervention d'urgence et premiers secours,3,8,0.2
+Médecin généraliste,Santé & Médical,Diagnostic médical et jugement clinique,30,42,12.6
+Médecin généraliste,Santé & Médical,Rédaction de rapports et documents,8,80,6.4
+Médecin généraliste,Santé & Médical,Recherche d'information et veille,7,85,6.0
+Médecin généraliste,Santé & Médical,Écoute active et compréhension contextuelle,12,22,2.6
+Médecin généraliste,Santé & Médical,Jugement complexe et planification stratégique,10,25,2.5
+Médecin généraliste,Santé & Médical,Communication verbale et présentations,8,25,2.0
+Médecin généraliste,Santé & Médical,Soins physiques aux personnes,15,12,1.8
+Médecin généraliste,Santé & Médical,Mentorat et développement des personnes,5,12,0.6
+Médecin généraliste,Santé & Médical,Soutien émotionnel et counseling,5,8,0.4
+Directeur d'hôtel,Hôtellerie & Restauration,Rédaction de rapports et documents,7,80,5.6
+Directeur d'hôtel,Hôtellerie & Restauration,Analyse de données et reconnaissance de patterns,7,78,5.5
+Directeur d'hôtel,Hôtellerie & Restauration,Coordination de projet et suivi,8,58,4.6
+Directeur d'hôtel,Hôtellerie & Restauration,Planification et gestion d'agenda,5,90,4.5
+Directeur d'hôtel,Hôtellerie & Restauration,Gestion de la relation client/parties prenantes,15,20,3.0
+Directeur d'hôtel,Hôtellerie & Restauration,Jugement complexe et planification stratégique,12,25,3.0
+Directeur d'hôtel,Hôtellerie & Restauration,Surveillance sécurité et conformité HSE,5,52,2.6
+Directeur d'hôtel,Hôtellerie & Restauration,Communication verbale et présentations,10,25,2.5
+Directeur d'hôtel,Hôtellerie & Restauration,Leadership d'équipe et gestion de personnel,18,12,2.2
+Directeur d'hôtel,Hôtellerie & Restauration,Résolution de conflits et médiation,8,8,0.6
+Directeur d'hôtel,Hôtellerie & Restauration,Mentorat et développement des personnes,5,12,0.6
+Policier,Gouvernement & Administration publique,"Classement, documentation et tenue de dossiers",7,92,6.4
+Policier,Gouvernement & Administration publique,Rédaction de rapports et documents,8,80,6.4
+Policier,Gouvernement & Administration publique,Surveillance de processus et supervision,7,72,5.0
+Policier,Gouvernement & Administration publique,Jugement complexe et planification stratégique,15,25,3.8
+Policier,Gouvernement & Administration publique,Tâches physiques en environnement variable,15,22,3.3
+Policier,Gouvernement & Administration publique,Surveillance sécurité et conformité HSE,6,52,3.1
+Policier,Gouvernement & Administration publique,Communication verbale et présentations,12,25,3.0
+Policier,Gouvernement & Administration publique,Écoute active et compréhension contextuelle,8,22,1.8
+Policier,Gouvernement & Administration publique,Intervention d'urgence et premiers secours,12,8,1.0
+Policier,Gouvernement & Administration publique,Résolution de conflits et médiation,10,8,0.8
+Infirmier/Infirmière,Santé & Médical,Surveillance de processus et supervision,15,72,10.8
+Infirmier/Infirmière,Santé & Médical,"Classement, documentation et tenue de dossiers",10,92,9.2
+Infirmier/Infirmière,Santé & Médical,Soins physiques aux personnes,30,12,3.6
+Infirmier/Infirmière,Santé & Médical,Diagnostic médical et jugement clinique,8,42,3.4
+Infirmier/Infirmière,Santé & Médical,Communication verbale et présentations,8,25,2.0
+Infirmier/Infirmière,Santé & Médical,Écoute active et compréhension contextuelle,7,22,1.5
+Infirmier/Infirmière,Santé & Médical,Enseignement et formation,5,25,1.2
+Infirmier/Infirmière,Santé & Médical,Soutien émotionnel et counseling,12,8,1.0
+Infirmier/Infirmière,Santé & Médical,Intervention d'urgence et premiers secours,5,8,0.4
+Directeur des ressources humaines,Ressources Humaines,Rédaction de rapports et documents,8,80,6.4
+Directeur des ressources humaines,Ressources Humaines,Évaluation de conformité réglementaire,8,72,5.8
+Directeur des ressources humaines,Ressources Humaines,Planification et gestion d'agenda,5,90,4.5
+Directeur des ressources humaines,Ressources Humaines,Jugement complexe et planification stratégique,12,25,3.0
+Directeur des ressources humaines,Ressources Humaines,Coordination de projet et suivi,5,58,2.9
+Directeur des ressources humaines,Ressources Humaines,Communication verbale et présentations,10,25,2.5
+Directeur des ressources humaines,Ressources Humaines,Leadership d'équipe et gestion de personnel,15,12,1.8
+Directeur des ressources humaines,Ressources Humaines,Écoute active et compréhension contextuelle,8,22,1.8
+Directeur des ressources humaines,Ressources Humaines,Gestion de la relation client/parties prenantes,7,20,1.4
+Directeur des ressources humaines,Ressources Humaines,Mentorat et développement des personnes,10,12,1.2
+Directeur des ressources humaines,Ressources Humaines,Résolution de conflits et médiation,12,8,1.0
+Plombier,Construction & Métiers,Tâches physiques en environnement variable,30,22,6.6
+Plombier,Construction & Métiers,Maintenance et réparation d'équipement,20,30,6.0
+Plombier,Construction & Métiers,Résolution créative de problèmes,12,35,4.2
+Plombier,Construction & Métiers,Surveillance sécurité et conformité HSE,8,52,4.2
+Plombier,Construction & Métiers,Évaluation de conformité réglementaire,5,72,3.6
+Plombier,Construction & Métiers,Motricité fine et travail de précision,10,35,3.5
+Plombier,Construction & Métiers,Communication verbale et présentations,7,25,1.8
+Plombier,Construction & Métiers,Gestion de la relation client/parties prenantes,8,20,1.6
+Gestionnaire de la réussite client,Service Client & Support,Rédaction de rapports et documents,8,80,6.4
+Gestionnaire de la réussite client,Service Client & Support,Analyse de données et reconnaissance de patterns,8,78,6.2
+Gestionnaire de la réussite client,Service Client & Support,Gestion de la relation client/parties prenantes,25,20,5.0
+Gestionnaire de la réussite client,Service Client & Support,Écoute active et compréhension contextuelle,15,22,3.3
+Gestionnaire de la réussite client,Service Client & Support,Communication verbale et présentations,12,25,3.0
+Gestionnaire de la réussite client,Service Client & Support,Coordination de projet et suivi,5,58,2.9
+Gestionnaire de la réussite client,Service Client & Support,Jugement complexe et planification stratégique,10,25,2.5
+Gestionnaire de la réussite client,Service Client & Support,"Persuasion, vente et négociation",7,15,1.1
+Gestionnaire de la réussite client,Service Client & Support,Mentorat et développement des personnes,5,12,0.6
+Gestionnaire de la réussite client,Service Client & Support,Résolution de conflits et médiation,5,8,0.4
+Vétérinaire,Agriculture,Diagnostic médical et jugement clinique,25,42,10.5
+Vétérinaire,Agriculture,Rédaction de rapports et documents,7,80,5.6
+Vétérinaire,Agriculture,Motricité fine et travail de précision,12,35,4.2
+Vétérinaire,Agriculture,Jugement complexe et planification stratégique,10,25,2.5
+Vétérinaire,Agriculture,Soins physiques aux personnes,20,12,2.4
+Vétérinaire,Agriculture,Communication verbale et présentations,8,25,2.0
+Vétérinaire,Agriculture,Écoute active et compréhension contextuelle,8,22,1.8
+Vétérinaire,Agriculture,Enseignement et formation,5,25,1.2
+Vétérinaire,Agriculture,Intervention d'urgence et premiers secours,5,8,0.4
+Travailleur social,Gouvernement & Administration publique,Rédaction de rapports et documents,8,80,6.4
+Travailleur social,Gouvernement & Administration publique,"Classement, documentation et tenue de dossiers",5,92,4.6
+Travailleur social,Gouvernement & Administration publique,Recherche d'information et veille,5,85,4.2
+Travailleur social,Gouvernement & Administration publique,Écoute active et compréhension contextuelle,15,22,3.3
+Travailleur social,Gouvernement & Administration publique,Jugement complexe et planification stratégique,12,25,3.0
+Travailleur social,Gouvernement & Administration publique,Communication verbale et présentations,10,25,2.5
+Travailleur social,Gouvernement & Administration publique,Soutien émotionnel et counseling,25,8,2.0
+Travailleur social,Gouvernement & Administration publique,Gestion de la relation client/parties prenantes,7,20,1.4
+Travailleur social,Gouvernement & Administration publique,Résolution de conflits et médiation,8,8,0.6
+Travailleur social,Gouvernement & Administration publique,Mentorat et développement des personnes,5,12,0.6
+Enseignant du primaire,Éducation,Enseignement et formation,35,25,8.8
+Enseignant du primaire,Éducation,Création de contenu et copywriting,7,72,5.0
+Enseignant du primaire,Éducation,Planification et gestion d'agenda,5,90,4.5
+Enseignant du primaire,Éducation,Rédaction de rapports et documents,5,80,4.0
+Enseignant du primaire,Éducation,Communication verbale et présentations,10,25,2.5
+Enseignant du primaire,Éducation,Garde d'enfants et soins aux aînés,15,10,1.5
+Enseignant du primaire,Éducation,Mentorat et développement des personnes,10,12,1.2
+Enseignant du primaire,Éducation,Soutien émotionnel et counseling,8,8,0.6
+Enseignant du primaire,Éducation,Résolution de conflits et médiation,5,8,0.4
+Physiothérapeute,Santé & Médical,Rédaction de rapports et documents,8,80,6.4
+Physiothérapeute,Santé & Médical,Diagnostic médical et jugement clinique,15,42,6.3
+Physiothérapeute,Santé & Médical,Soins physiques aux personnes,30,12,3.6
+Physiothérapeute,Santé & Médical,Enseignement et formation,12,25,3.0
+Physiothérapeute,Santé & Médical,Motricité fine et travail de précision,8,35,2.8
+Physiothérapeute,Santé & Médical,Écoute active et compréhension contextuelle,10,22,2.2
+Physiothérapeute,Santé & Médical,Communication verbale et présentations,7,25,1.8
+Physiothérapeute,Santé & Médical,Soutien émotionnel et counseling,10,8,0.8
+Conseiller scolaire,Éducation,"Classement, documentation et tenue de dossiers",7,92,6.4
+Conseiller scolaire,Éducation,Rédaction de rapports et documents,7,80,5.6
+Conseiller scolaire,Éducation,Écoute active et compréhension contextuelle,20,22,4.4
+Conseiller scolaire,Éducation,Communication verbale et présentations,12,25,3.0
+Conseiller scolaire,Éducation,Soutien émotionnel et counseling,25,8,2.0
+Conseiller scolaire,Éducation,Mentorat et développement des personnes,15,12,1.8
+Conseiller scolaire,Éducation,Enseignement et formation,6,25,1.5
+Conseiller scolaire,Éducation,Résolution de conflits et médiation,8,8,0.6
+Médiateur / Arbitre,Juridique,Rédaction de rapports et documents,7,80,5.6
+Médiateur / Arbitre,Juridique,Analyse juridique et recherche de jurisprudence,8,62,5.0
+Médiateur / Arbitre,Juridique,Écoute active et compréhension contextuelle,20,22,4.4
+Médiateur / Arbitre,Juridique,Communication verbale et présentations,15,25,3.8
+Médiateur / Arbitre,Juridique,Jugement complexe et planification stratégique,12,25,3.0
+Médiateur / Arbitre,Juridique,Résolution de conflits et médiation,30,8,2.4
+Médiateur / Arbitre,Juridique,"Persuasion, vente et négociation",8,15,1.2
+Conseiller en santé mentale,Santé & Médical,Rédaction de rapports et documents,8,80,6.4
+Conseiller en santé mentale,Santé & Médical,Écoute active et compréhension contextuelle,20,22,4.4
+Conseiller en santé mentale,Santé & Médical,Recherche d'information et veille,5,85,4.2
+Conseiller en santé mentale,Santé & Médical,Soutien émotionnel et counseling,35,8,2.8
+Conseiller en santé mentale,Santé & Médical,Jugement complexe et planification stratégique,10,25,2.5
+Conseiller en santé mentale,Santé & Médical,Communication verbale et présentations,10,25,2.5
+Conseiller en santé mentale,Santé & Médical,Enseignement et formation,7,25,1.8
+Conseiller en santé mentale,Santé & Médical,Résolution de conflits et médiation,5,8,0.4
+Ambulancier / Paramédic,Santé & Médical,Diagnostic médical et jugement clinique,15,42,6.3
+Ambulancier / Paramédic,Santé & Médical,"Classement, documentation et tenue de dossiers",5,92,4.6
+Ambulancier / Paramédic,Santé & Médical,Soins physiques aux personnes,25,12,3.0
+Ambulancier / Paramédic,Santé & Médical,Intervention d'urgence et premiers secours,30,8,2.4
+Ambulancier / Paramédic,Santé & Médical,Tâches physiques en environnement variable,10,22,2.2
+Ambulancier / Paramédic,Santé & Médical,Communication verbale et présentations,8,25,2.0
+Ambulancier / Paramédic,Santé & Médical,Jugement complexe et planification stratégique,7,25,1.8
+Pompier,Gouvernement & Administration publique,Tâches physiques en environnement variable,25,22,5.5
+Pompier,Gouvernement & Administration publique,Surveillance sécurité et conformité HSE,8,52,4.2
+Pompier,Gouvernement & Administration publique,Surveillance de processus et supervision,5,72,3.6
+Pompier,Gouvernement & Administration publique,Intervention d'urgence et premiers secours,30,8,2.4
+Pompier,Gouvernement & Administration publique,Maintenance et réparation d'équipement,7,30,2.1
+Pompier,Gouvernement & Administration publique,Leadership d'équipe et gestion de personnel,10,12,1.2
+Pompier,Gouvernement & Administration publique,Communication verbale et présentations,4,25,1.0
+Pompier,Gouvernement & Administration publique,Soins physiques aux personnes,8,12,1.0
+Pompier,Gouvernement & Administration publique,Enseignement et formation,3,25,0.8
+Enseignant en éducation spécialisée,Éducation,Rédaction de rapports et documents,8,80,6.4
+Enseignant en éducation spécialisée,Éducation,Enseignement et formation,25,25,6.2
+Enseignant en éducation spécialisée,Éducation,Écoute active et compréhension contextuelle,10,22,2.2
+Enseignant en éducation spécialisée,Éducation,Communication verbale et présentations,8,25,2.0
+Enseignant en éducation spécialisée,Éducation,Garde d'enfants et soins aux aînés,15,10,1.5
+Enseignant en éducation spécialisée,Éducation,Mentorat et développement des personnes,12,12,1.4
+Enseignant en éducation spécialisée,Éducation,Soutien émotionnel et counseling,15,8,1.2
+Enseignant en éducation spécialisée,Éducation,Résolution de conflits et médiation,7,8,0.6

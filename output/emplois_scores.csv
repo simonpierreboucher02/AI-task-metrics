@@ -1,0 +1,104 @@
+ID,Emploi (FR),Emploi (EN),Secteur,Score AI (%),Niveau de risque,Score Reference (%),Source Reference
+DATA_ENTRY_CLERK,Commis à la saisie de données,Data Entry Clerk,Technologie & Informatique,91.8,Tres Eleve,98.5,F&O
+PAYROLL_CLERK,Commis à la paie,Payroll Clerk,Ressources Humaines,87.5,Tres Eleve,97.0,F&O
+MEDICAL_CODER,Codeur médical,Medical Coder/Biller,Santé & Médical,85.5,Tres Eleve,84.0,F&O
+LEGAL_SECRETARY,Secrétaire juridique,Legal Secretary,Juridique,82.8,Tres Eleve,98.0,F&O
+TAX_PREPARER,Préparateur d'impôts,Tax Preparer,Finance & Banque,80.7,Tres Eleve,99.0,F&O
+MEDICAL_TRANSCRIPTIONIST,Transcripteur médical,Medical Transcriptionist,Santé & Médical,80.7,Tres Eleve,98.0,F&O
+PARALEGAL,Parajuriste / Assistant juridique,Paralegal / Legal Assistant,Juridique,79.9,Tres Eleve,94.0,F&O
+ACCOUNTANT,Comptable,Accountant / Auditor,Finance & Banque,79.7,Tres Eleve,94.0,F&O
+BANK_TELLER,Caissier de banque,Bank Teller,Finance & Banque,77.4,Tres Eleve,98.0,F&O
+TAX_EXAMINER,Examinateur fiscal,Tax Examiner / Revenue Agent,Gouvernement & Administration publique,77.3,Tres Eleve,93.0,F&O
+INSURANCE_UNDERWRITER,Souscripteur d'assurance,Insurance Underwriter,Finance & Banque,76.4,Tres Eleve,99.0,F&O
+WAREHOUSE_WORKER,Manutentionnaire / Magasinier,Warehouse Worker,Commerce & Vente au détail,75.4,Tres Eleve,85.0,F&O
+LAB_TECHNICIAN,Technicien de laboratoire,Lab Technician,Science & Recherche,74.5,Eleve,91.0,F&O
+LOGISTICS_ANALYST,Analyste logistique,Logistics Analyst,Transport & Logistique,73.5,Eleve,59.0,F&O
+QUALITY_INSPECTOR,Inspecteur qualité,Quality Control Inspector,Manufacturier & Industriel,73.5,Eleve,81.0,F&O
+TECHNICAL_WRITER,Rédacteur technique,Technical Writer,Technologie & Informatique,71.8,Eleve,89.0,F&O
+TRANSLATOR,Traducteur / Interprète,Translator / Interpreter,Créatif & Médias,71.5,Eleve,38.0,F&O
+APPRAISER,Évaluateur immobilier,Appraiser / Assessor,Immobilier,71.4,Eleve,90.0,F&O
+FINANCIAL_ANALYST,Analyste financier,Financial Analyst,Finance & Banque,71.3,Eleve,23.0,F&O
+DATA_SCIENTIST,Scientifique des données,Data Scientist,Technologie & Informatique,71.1,Eleve,5.0,F&O (est.)
+ASSEMBLY_WORKER,Ouvrier d'assemblage,Assembly Line Worker,Manufacturier & Industriel,70.8,Eleve,97.0,F&O
+SEO_SPECIALIST,Spécialiste SEO/SEM,SEO / SEM Specialist,Marketing & Communication,70.8,Eleve,50.0,F&O (est.)
+ACTUARY,Actuaire,Actuary,Finance & Banque,70.6,Eleve,21.0,F&O
+QA_ENGINEER,Ingénieur QA / Testeur,QA Engineer,Technologie & Informatique,70.4,Eleve,57.0,F&O
+LIBRARIAN,Bibliothécaire,Librarian,Éducation,69.0,Eleve,65.0,F&O
+DISPATCHER,Répartiteur / Dispatcher,Dispatcher,Transport & Logistique,67.2,Eleve,78.0,F&O
+MARKET_RESEARCH_ANALYST,Analyste d'études de marché,Market Research Analyst,Marketing & Communication,66.8,Eleve,61.0,F&O
+CASHIER,Caissier,Cashier,Commerce & Vente au détail,66.7,Eleve,97.0,F&O
+RECEPTIONIST,Réceptionniste,Receptionist,Service Client & Support,66.5,Eleve,96.0,F&O
+SUPPLY_CHAIN_COORD,Coordinateur chaîne d'approvisionnement,Supply Chain Coordinator,Manufacturier & Industriel,66.5,Eleve,59.0,F&O
+HELP_DESK_TIER1,Support technique (Niveau 1),Help Desk / Tech Support (Tier 1),Service Client & Support,64.5,Eleve,65.0,F&O
+CYBERSECURITY_ANALYST,Analyste en cybersécurité,Cybersecurity Analyst,Technologie & Informatique,63.7,Eleve,21.0,F&O
+POWER_PLANT_OPERATOR,Opérateur de centrale électrique,Power Plant Operator,Énergie & Services publics,61.0,Eleve,85.0,F&O
+COPYWRITER,Rédacteur publicitaire,Copywriter,Créatif & Médias,60.0,Eleve,65.0,F&O (est.)
+SOCIAL_MEDIA_MANAGER,Gestionnaire de médias sociaux,Social Media Manager,Marketing & Communication,59.4,Eleve,20.0,F&O (est.)
+SYSADMIN,Administrateur systèmes,Systems Administrator,Technologie & Informatique,58.6,Eleve,65.0,F&O
+DEVOPS_ENGINEER,Ingénieur DevOps / Cloud,DevOps / Cloud Engineer,Technologie & Informatique,58.0,Eleve,7.0,F&O (est.)
+TRUCK_DRIVER,Camionneur (longue distance),Truck Driver (Long-haul),Transport & Logistique,57.7,Eleve,79.0,F&O
+ECOMMERCE_MANAGER,Gestionnaire e-commerce,E-commerce Manager,Commerce & Vente au détail,57.6,Eleve,10.0,F&O (est.)
+HOTEL_FRONT_DESK,Réceptionniste d'hôtel,Hotel Front Desk Clerk,Hôtellerie & Restauration,57.6,Eleve,94.0,F&O
+PHARMACIST,Pharmacien,Pharmacist,Santé & Médical,57.6,Eleve,1.2,F&O
+JOURNALIST,Journaliste,Journalist / Reporter,Créatif & Médias,56.7,Eleve,11.0,F&O
+CALL_CENTER_AGENT,Agent de centre d'appels,Call Center Agent,Service Client & Support,55.9,Eleve,85.0,F&O (est.)
+SOFTWARE_ENGINEER,Ingénieur logiciel,Software Engineer,Technologie & Informatique,55.7,Eleve,4.2,F&O
+WELDER,Soudeur,Welder,Manufacturier & Industriel,55.4,Eleve,94.0,F&O
+FARM_WORKER,Ouvrier agricole,Farm Worker / Laborer,Agriculture,55.1,Eleve,87.0,F&O
+PETROLEUM_ENGINEER,Ingénieur pétrolier,Petroleum Engineer,Énergie & Services publics,54.0,Modere,2.2,F&O
+CIVIL_ENGINEER,Ingénieur civil,Civil Engineer,Construction & Métiers,54.0,Modere,1.9,F&O
+INDUSTRIAL_ENGINEER,Ingénieur industriel,Industrial Engineer,Manufacturier & Industriel,53.9,Modere,2.1,F&O
+CUSTOMER_SERVICE_REP,Représentant du service à la clientèle,Customer Service Representative,Service Client & Support,51.8,Modere,55.0,F&O
+RADIOLOGIST,Radiologue,Radiologist,Santé & Médical,51.5,Modere,4.0,F&O (est.)
+CITY_PLANNER,Urbaniste,City / Town Planner,Gouvernement & Administration publique,51.0,Modere,14.0,F&O
+GRAPHIC_DESIGNER,Designer graphique,Graphic Designer,Créatif & Médias,50.8,Modere,8.2,F&O
+RESEARCH_SCIENTIST,Chercheur scientifique,Research Scientist,Science & Recherche,50.8,Modere,7.0,F&O (est.)
+AGRONOMIST,Agronome / Scientifique agricole,Crop Scientist / Agronomist,Agriculture,49.2,Modere,2.0,F&O (est.)
+VIDEO_EDITOR,Monteur vidéo,Video / Film Editor,Créatif & Médias,49.0,Modere,18.0,F&O (est.)
+RECRUITER,Recruteur,Recruiter / Talent Acquisition,Ressources Humaines,48.0,Modere,40.0,F&O (est.)
+EVENT_PLANNER,Organisateur d'événements,Event / Meeting Planner,Hôtellerie & Restauration,47.3,Modere,7.4,F&O
+PROPERTY_MANAGER,Gestionnaire immobilier,Property Manager,Immobilier,47.0,Modere,36.0,F&O
+BIOMEDICAL_ENGINEER,Ingénieur biomédical,Biomedical Engineer,Science & Recherche,46.3,Modere,4.1,F&O
+INVESTMENT_BANKER,Banquier d'investissement,Investment Banker,Finance & Banque,46.2,Modere,10.0,F&O (est.)
+UX_DESIGNER,Designer UX/UI,UX/UI Designer,Technologie & Informatique,44.4,Modere,14.0,F&O (est.)
+LAWYER,Avocat,Lawyer,Juridique,44.2,Modere,3.5,F&O
+MAINTENANCE_TECH,Technicien de maintenance,Maintenance Technician,Manufacturier & Industriel,43.6,Modere,64.0,F&O
+PR_SPECIALIST,Spécialiste en relations publiques,Public Relations Specialist,Marketing & Communication,43.1,Modere,18.0,F&O
+COMMERCIAL_PILOT,Pilote commercial,Commercial Pilot,Transport & Logistique,43.0,Modere,18.0,F&O (est.)
+IT_PROJECT_MANAGER,Chef de projet TI,IT Project Manager,Technologie & Informatique,42.7,Modere,12.0,F&O
+RETAIL_SALESPERSON,Vendeur au détail,Retail Salesperson,Commerce & Vente au détail,42.7,Modere,92.0,F&O
+CONSTRUCTION_MANAGER,Directeur de construction,Construction Manager,Construction & Métiers,42.5,Modere,8.0,F&O (est.)
+UNIVERSITY_PROFESSOR,Professeur d'université,University Professor,Éducation,42.5,Modere,3.2,F&O
+WAITER,Serveur,Waiter / Waitress,Hôtellerie & Restauration,42.2,Modere,94.0,F&O
+TRAINING_SPECIALIST,Spécialiste en formation,Training / L&D Specialist,Ressources Humaines,42.1,Modere,12.0,F&O
+REAL_ESTATE_AGENT,Agent immobilier,Real Estate Agent / Broker,Immobilier,41.9,Modere,86.0,F&O
+MUSICIAN,Musicien / Compositeur,Musician / Composer,Créatif & Médias,41.6,Modere,7.4,F&O
+WIND_TURBINE_TECH,Technicien éolien,Wind Turbine Technician,Énergie & Services publics,41.3,Modere,10.0,F&O (est.)
+ARCHITECT,Architecte,Architect,Construction & Métiers,41.0,Modere,1.8,F&O
+PLANT_MANAGER,Directeur d'usine,Plant / Factory Manager,Manufacturier & Industriel,40.9,Modere,5.0,F&O (est.)
+FIELD_SERVICE_TECH,Technicien de service sur le terrain,Field Service Technician,Service Client & Support,40.8,Modere,12.0,F&O (est.)
+AIR_TRAFFIC_CONTROLLER,Contrôleur aérien,Air Traffic Controller,Transport & Logistique,40.8,Modere,1.4,F&O
+CHEF,Chef cuisinier,Chef / Head Cook,Hôtellerie & Restauration,39.5,Modere,10.0,F&O
+MARKETING_MANAGER,Directeur marketing,Marketing Manager,Marketing & Communication,39.0,Modere,1.4,F&O
+JUDGE,Juge,Judge / Magistrate,Juridique,38.5,Modere,1.4,F&O (est.)
+FINANCIAL_ADVISOR,Conseiller financier,Financial Advisor,Finance & Banque,37.4,Modere,58.0,F&O
+ELECTRICIAN,Électricien,Electrician,Construction & Métiers,37.2,Modere,15.0,F&O
+STORE_MANAGER,Gérant de magasin,Store Manager,Commerce & Vente au détail,36.6,Modere,18.0,F&O
+SURGEON,Chirurgien,Surgeon,Santé & Médical,36.2,Modere,0.4,F&O
+PHYSICIAN,Médecin généraliste,General Physician,Santé & Médical,34.9,Bas,0.4,F&O
+HOTEL_MANAGER,Directeur d'hôtel,Hotel Manager,Hôtellerie & Restauration,34.7,Bas,7.0,F&O (est.)
+POLICE_OFFICER,Policier,Police Officer,Gouvernement & Administration publique,34.6,Bas,9.8,F&O
+NURSE,Infirmier/Infirmière,Registered Nurse,Santé & Médical,33.1,Bas,0.9,F&O
+HR_MANAGER,Directeur des ressources humaines,HR Manager,Ressources Humaines,32.2,Bas,10.0,F&O
+PLUMBER,Plombier,Plumber,Construction & Métiers,31.4,Bas,7.3,F&O
+CUSTOMER_SUCCESS_MGR,Gestionnaire de la réussite client,Customer Success Manager,Service Client & Support,31.4,Bas,10.0,F&O (est.)
+VETERINARIAN,Vétérinaire,Veterinarian,Agriculture,30.6,Bas,0.4,F&O
+SOCIAL_WORKER,Travailleur social,Social Worker,Gouvernement & Administration publique,28.7,Bas,0.3,F&O
+ELEMENTARY_TEACHER,Enseignant du primaire,Elementary School Teacher,Éducation,28.5,Bas,0.4,F&O
+PHYSICAL_THERAPIST,Physiothérapeute,Physical Therapist,Santé & Médical,26.8,Bas,2.1,F&O
+SCHOOL_COUNSELOR,Conseiller scolaire,School Counselor,Éducation,25.4,Bas,0.5,F&O
+MEDIATOR,Médiateur / Arbitre,Mediator / Arbitrator,Juridique,25.3,Bas,2.0,F&O (est.)
+MENTAL_HEALTH_COUNSELOR,Conseiller en santé mentale,Mental Health Counselor,Santé & Médical,25.0,Bas,0.3,F&O
+EMT_PARAMEDIC,Ambulancier / Paramédic,EMT / Paramedic,Santé & Médical,22.2,Bas,5.0,F&O
+FIREFIGHTER,Pompier,Firefighter,Gouvernement & Administration publique,21.7,Bas,1.7,F&O
+SPECIAL_ED_TEACHER,Enseignant en éducation spécialisée,Special Education Teacher,Éducation,21.6,Bas,0.2,F&O (est.)
